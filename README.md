@@ -1,5 +1,4 @@
 # AI-Sakura-QC
-## - AI Bootcamp Intermediate
 ## UI/UX Design
 
 Figma Design: 
